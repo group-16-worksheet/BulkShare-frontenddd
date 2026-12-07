@@ -1,22 +1,27 @@
-
 :root {
-  --green: #559963;
-  --green-dark: #317b45;
-  --green-pale: #eaf5e9;
-  --ink: #202923;
-  --line: #e2e7e3;
-  --bg: #f1f4f1;
-}
+    --green: #17633C;
+    --green-dark: #075C35;
+    --green-pale: #EAF3E7;
 
+    --ink: #183D2C;
+    --line: #D8C9B2;
+
+    --bg: #FDF8F2;
+    --card-bg: #FFFCF6;
+    --sidebar-bg: #F9EEDF;
+    --table-bg: #F5EEDF;
+
+    --orange: #F28C18;
+}
 * {
+   margin: 0;
+    padding: 0;
   box-sizing: border-box;
 }
-
 body {
-  margin: 0;
-  background: var(--bg);
-  font: 14px/1.45 Arial, sans-serif;
-  color: var(--ink);
+    background: #fdf8f2;
+    font-family: Arial, sans-serif;
+    color: #183D2C;
 }
 
 button {
@@ -33,9 +38,11 @@ button {
   display: grid;
   grid-template-columns: 210px minmax(0, 1fr);
   gap: 18px;
+  background: #FAF7F0;
+    border: 1px solid #D8C9B2;
+    border-radius: 13px;
 }
 .sidebar {
-    background: white;
     border-radius: 13px;
     padding: 20px 12px;
     display: flex;
@@ -43,6 +50,8 @@ button {
     min-height: calc(100vh - 44px);
     position: relative;
     overflow: hidden;
+     background: #f9eedf;
+    border-right: 1px solid #D8C9B2;
 }
 /* BulkShare Logo and Name */
 .brand {
@@ -95,11 +104,15 @@ button {
 
 .nav button.active,
 .nav button:hover {
-  background: var(--green);
+  background: #EF7C12;
   color: white;
 }
 .main {
   min-width: 0;
+   background: #FFFCF6;
+    border: 1px solid #D8C9B2;
+    border-radius: 12px;
+    padding: 16px;
 }
 
 .topbar {
@@ -111,16 +124,47 @@ button {
   justify-content: space-between;
   gap: 12px;
   margin-bottom: 18px;
+   background: #FFFCF6;
+    border: 1px solid #E5D9C7;
+}
+.group-selector {
+    display: flex;
+    align-items: center;
+    width: 164px;
+    height: 29px;
+    padding: 0 7px;
+    border: #D8C9B2;
+    border-radius: 9px;
+    box-sizing: border-box;
+    cursor: pointer;
+    font-weight: 700;
+  background: #F7F0E5;
+    gap: 5px;
 }
 
-.group-select {
-  border: 1px solid var(--line);
-  background: #fafcfb;
-  padding: 9px 12px;
-  border-radius: 8px;
-  font-weight: 700;
+.group-icon {
+    font-size: 15px;
+    color: #75c900;
 }
 
+.group-name {
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    flex: 1;
+}
+
+.group-divider {
+    height: 17px;
+    width: 1px;
+    background: #d0d0d0;
+    border: none;
+}
+
+.dropdown-arrow {
+    font-size: 13px;
+    padding: 0 3px;
+}
 .top-actions {
   display: flex;
   align-items: center;
@@ -131,13 +175,12 @@ button {
   border-radius: 8px;
   padding: 10px 13px;
   font-weight: 700;
-  background: #f7faf7;
   border: 1px solid #dce5de;
   color: #34433a;
 }
 
 .btn.primary {
-  background: var(--green);
+   background: #075C35;
   color: white;
 }
 
@@ -195,9 +238,10 @@ button {
 }
 
 .panel {
-  background: white;
   border-radius: 12px;
   padding: 18px;
+  background: #FFFCF6;
+    border: 1px solid #D8C9B2;
 }
 
 .panel h2 {
@@ -213,19 +257,19 @@ button {
 
 .portion {
   height: 104px;
-  border: 2px solid #dce2dd;
   border-radius: 9px;
-  background: #fafbfa;
   position: relative;
   display: grid;
   place-items: center;
   color: var(--green-dark);
   font-size: 28px;
+    background: #F8F3E9;
+    border-color: #D8C9B2;
 }
 
 .portion.claimed {
-  background: var(--green-pale);
-  border-color: #8bb894;
+   background: #EAF3E7;
+    border-color: #9DBE9E;
 }
 
 .portion .number {
@@ -273,11 +317,11 @@ table {
 th, td {
   padding: 12px 11px;
   text-align: left;
-  border-bottom: 1px solid var(--line);
+  border-color: #E5D9C7;
 }
 
 th {
-  background: #f1f2f1;
+  background: #F5EEDF;
   font-size: 12px;
 }
 
@@ -318,7 +362,6 @@ td {
 }
 
 .saved-banner {
-  background: #609d69;
   color: white;
   padding: 17px 22px;
   border-radius: 9px;
@@ -328,6 +371,7 @@ td {
   gap: 15px;
   font-weight: 700;
   text-align: center;
+   background: #075C35;
 }
 
 .saved-banner strong {
@@ -407,11 +451,12 @@ td {
     font-size: 23px;
   }
 }
+
 .app::before,
 .app::after,
 .main::before,
 .main::after,
 body::before,
 body::after {
-    display: none !important;
+    display: none
 }

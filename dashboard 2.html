@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BulkShare Dashboard</title>
+    <link rel="stylesheet" href="dashboard 2.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">▦</span>
+            <div>
+                <h2>Bulk<span>Share</span></h2>
+                <small>ACCOUNT ORDER-SHARING PLATFORM</small>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+            <a href="#" class="menu-item active" data-page="Dashboard">
+                <span>▣</span> Dashboard
+            </a>
+
+            <a href="#" class="menu-item" data-page="Notifications">
+                <span>♧</span> Notifications
+            </a>
+
+            <a href="#" class="menu-item" data-page="Orders">
+                <span>▤</span> Orders
+            </a>
+
+            <a href="#" class="menu-item" data-page="My Groups">
+                <span>♧</span> My Groups
+            </a>
+
+            <a href="#" class="menu-item" data-page="Wallet">
+                <span>▣</span> Wallet
+            </a>
+
+            <a href="#" class="menu-item" data-page="Customer Care">
+                <span>♧</span> Customer Care
+            </a>
+
+            <a href="#" class="menu-item" data-page="Profile">
+                <span>♙</span> Profile
+            </a>
+        </nav>
+
+        <button class="logout">
+            ⇥ &nbsp; Logout
+        </button>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="mobile-logo">
+                Bulk<span>Share</span>
+            </div>
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" id="searchInput"
+                    placeholder="Search all products across the platform">
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <div class="top-icons">
+                <button class="top-icon">
+                    <span>▣</span>
+                    <small>Orders</small>
+                </button>
+
+                <button class="top-icon">
+                    <span>♧</span>
+                    <small>Notify</small>
+                </button>
+
+                <button class="top-icon">
+                    <span>♟</span>
+                    <small>Alert</small>
+                </button>
+
+                <button class="top-icon profile-icon">
+                    <span>♙</span>
+                    <small>Profile</small>
+                </button>
+            </div>
+
+        </header>
+
+
+        <!-- GREETING -->
+        <section class="greeting">
+            <h3>Good morning, Joel!</h3>
+        </section>
+
+
+        <!-- DASHBOARD BODY -->
+        <section class="dashboard-content">
+
+            <!-- LEFT COLUMN -->
+            <div class="left-content">
+
+                <!-- FILTER TABS -->
+                <div class="filter-tabs">
+                    <button class="tab active" data-filter="Overview">
+                        Overview
+                    </button>
+
+                    <button class="tab" data-filter="Activity">
+                        Activity
+                    </button>
+                </div>
+
+
+                <!-- RECENT ORDERS -->
+                <section class="recent-orders">
+
+                    <div class="section-heading">
+                        <div>
+                            <h3>Recent Preorders</h3>
+                            <p>Your latest order activities</p>
+                        </div>
+                    </div>
+
+                    <div class="orders-list" id="ordersList">
+
+                        <div class="order-item" data-order="Order #001">
+                            <div class="order-icon">▣</div>
+
+                            <div class="order-info">
+                                <h4>Order #001</h4>
+                                <p>12/04/2024</p>
+                            </div>
+
+                            <div class="order-price">
+                                <strong>NGN 5,400</strong>
+                                <span class="status pending">Pending</span>
+                            </div>
+                        </div>
+
+
+                        <div class="order-item" data-order="Order #002">
+                            <div class="order-icon">▣</div>
+
+                            <div class="order-info">
+                                <h4>Order #002</h4>
+                                <p>12/04/2024</p>
+                            </div>
+
+                            <div class="order-price">
+                                <strong>NGN 12,000</strong>
+                                <span class="status completed">Completed</span>
+                            </div>
+                        </div>
+
+
+                        <div class="order-item" data-order="Order #003">
+                            <div class="order-icon">▣</div>
+
+                            <div class="order-info">
+                                <h4>Order #003</h4>
+                                <p>12/04/2024</p>
+                            </div>
+
+                            <div class="order-price">
+                                <strong>NGN 8,200</strong>
+                                <span class="status pending">Pending</span>
+                            </div>
+                        </div>
+
+
+                        <div class="order-item" data-order="Order #004">
+                            <div class="order-icon">▣</div>
+
+                            <div class="order-info">
+                                <h4>Order #004</h4>
+                                <p>12/04/2024</p>
+                            </div>
+
+                            <div class="order-price">
+                                <strong>NGN 14,800</strong>
+                                <span class="status cancelled">Cancelled</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <button class="view-orders" id="viewOrders">
+                        View All Preorders
+                    </button>
+
+                </section>
+
+            </div>
+
+
+            <!-- RIGHT COLUMN -->
+            <div class="right-content">
+
+                <!-- STATISTICS CARDS -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-heading">
+                            <h4>Wallet Balance</h4>
+                            <span>▣</span>
+                        </div>
+
+                        <h2 class="green-text">NGN 24,450.72</h2>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <div class="stat-heading">
+                            <h4>Active Preorder</h4>
+                            <span>♧</span>
+                        </div>
+
+                        <h2>4</h2>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <div class="stat-heading">
+                            <h4>Completed Orders</h4>
+                            <span>◉</span>
+                        </div>
+
+                        <h2>2</h2>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <div class="stat-heading">
+                            <h4>Avg Order Value</h4>
+                            <span>⌁</span>
+                        </div>
+
+                        <h2>NGN21,342.21</h2>
+                    </div>
+
+                </div>
+
+
+                <!-- CHART CARD -->
+                <section class="chart-card">
+
+                    <div class="chart-container">
+
+                        <div class="donut-chart">
+                            <div class="chart-center">
+                                <span>Total Value</span>
+                                <strong>NGN21,342.21</strong>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="chart-legend">
+                        <span><i class="dot green-dot"></i> Active</span>
+                        <span><i class="dot dark-dot"></i> Paid</span>
+                        <span><i class="dot orange-dot"></i> Pending</span>
+                        <span><i class="dot yellow-dot"></i> Completed</span>
+                    </div>
+
+
+                    <!-- CHART SUMMARY -->
+                    <div class="chart-summary">
+
+                        <div class="summary-item">
+                            <p>Active Preorder</p>
+                            <strong>4</strong>
+                        </div>
+
+                        <div class="summary-item">
+                            <p>Active Group</p>
+                            <strong>4</strong>
+                        </div>
+
+                        <div class="summary-item">
+                            <p>Avg Order Value</p>
+                            <strong>NGN21,342.21</strong>
+                        </div>
+
+                        <div class="summary-item">
+                            <p>Completed Orders</p>
+                            <strong>2</strong>
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <div class="footer-item">
+                <span>◉</span>
+                <p>Safe & Secure<br>Transactions</p>
+            </div>
+
+            <div class="footer-item">
+                <span>▥</span>
+                <p>Bulk Shared Price<br>Benefits</p>
+            </div>
+
+            <div class="footer-item">
+                <span>♧</span>
+                <p>Reliable Orders<br>Management</p>
+            </div>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
