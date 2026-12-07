@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BulkShare Dashboard</title>
+  <link rel="stylesheet" href="second.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+    <span class="brand-icon"><img src="assets/symbol.png" alt="symbol"></span>
+    <span class="brand-name">BulkShare</span>
+</div>
+    <nav class="nav">
+      <button class="active">⌂ Group Home</button>
+      <button>▱ Open Shares</button>
+      <button>♙ My Portions</button>
+      <button>▤ Receipts</button>
+      <button>◴ Savings History</button>
+    </nav>
+</aside>
+  <main class="main">
+
+    <header class="topbar">
+      <button class="group-select" id="groupSelect">
+        👥 Ogba Estate Mums ⌄
+      </button>
+
+      <div class="top-actions">
+        <button class="btn" id="inviteBtn">
+          🔗 Invite Members via Link
+        </button>
+
+        <button class="btn primary" id="newShareBtn">
+          ＋ Create New Share
+        </button>
+
+        <div class="avatar">AT</div>
+      </div>
+    </header>
+
+    <section class="heading">
+      <h1>
+        50kg Bag of Mama Gold Rice (5 Portions)
+        <span class="pill">Open</span>
+      </h1>
+
+      <div class="status-steps">
+        <span>Full</span>
+        <span>Bought</span>
+        <span>Pickup</span>
+        <span>Completed</span>
+      </div>
+    </section>
+
+    <section class="summary-grid">
+
+      <div class="panel">
+        <h2>♟ Claim Your Portions (1 Portion = 10kg)</h2>
+
+        <div class="portions" id="portions">
+          <button class="portion claimed" data-index="1">
+            <span class="number">1</span>
+            <span class="tick">&#9989;</span>&#9989;
+          </button>
+
+          <button class="portion claimed" data-index="2">
+            <span class="number">2</span>
+            <span class="tick">&#9989;</span>&#9989;
+          </button>
+
+          <button class="portion claimed" data-index="3">
+            <span class="number">3</span>◎
+          </button>
+
+          <button class="portion" data-index="4">＋</button>
+          <button class="portion" data-index="5">＋</button>
+        </div>
+      </div>
+
+      <div class="panel summary">
+        <h2>My Contribution Summary</h2>
+
+        <div class="metric">
+          <span>My Claim:</span>
+          <strong id="claimCount">2 Portions</strong>
+        </div>
+
+        <div class="metric">
+          <span>Paid:</span>
+          <strong id="paidAmount">NGN 33,000</strong>
+        </div>
+
+        <div class="metric">
+          <span>Est. Savings:</span>
+          <strong>NGN 7,000</strong>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="panel table-panel">
+      <h2>Coordinator Payment Review - 50kg of Rice</h2>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Member Name</th>
+              <th>Portions Claimed</th>
+              <th>Amount Due</th>
+              <th>Payment Proof</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Adebayo K.</td>
+              <td>2 Portions</td>
+              <td>NGN 33,000</td>
+              <td>
+                <button class="proof" data-proof="Receipt">
+                  View Receipt
+                </button>
+              </td>
+              <td><span class="tag">✓ Confirmed</span></td>
+              <td>
+                <button class="action" disabled>✓ Approved</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Ngozi O.</td>
+              <td>1 Portion</td>
+              <td>NGN 16,500</td>
+              <td>
+                <button class="proof" data-proof="Payment proof">
+                  View Proof
+                </button>
+              </td>
+              <td>
+                <span class="tag pending" id="ngoziStatus">
+                  Pending Review
+                </span>
+              </td>
+              <td>
+                <button class="action" id="confirmNgozi">
+                  Confirm
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="saved-banner">
+      <span class="check">●✓</span>
+      <span>
+        Total Saved with BulkShare:
+        <strong>NGN 24,500</strong>
+        across 4 completed shares
+      </span>
+    </div>
+
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -53,17 +53,36 @@ body {
 .Explore {
   background-color: #005832;
   border-radius: 10px;
-  width: 156px;
-  height: 32px;
+  width: 256px;
+  height: 53px;
   color: #fffaf2;
   margin-top: 20px;
+  gap: 10px;
+   font-weight: 600px;
+  font-size: 16px;
+  font-style: SemiBold;
+  line-height: 125%;
+  letter-spacing: 5%;
+  font-family: Poppins;
+}
+.Explorework {
+  gap: 35px;
+  
 }
 .Works{
   background-color: #FCECDD;
   border-radius: 10px;
-  height: 32px;
-  width: 100px;
+  height: 53px;
+  width: 198px;
   margin-top: 20px;
+  gap: 10px;
+  color: #005832;
+  font-weight: 600px;
+  font-size: 16px;
+  font-style: SemiBold;
+  line-height: 125%;
+  letter-spacing: 5%;
+  font-family: Poppins;
 }
 .features {
       display: flex;

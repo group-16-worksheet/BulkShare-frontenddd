@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BulkShare Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div>🛒</div>
+            <div>
+                <h2>BulkShare</h2>
+                <p>Foodstuff Group-Buying & Sharing Platform</p>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-table-columns"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-regular fa-message"></i>
+                <span>Notifications</span>
+            </a>
+
+            <a href="#" class="menu-item active">
+                <i class="fa-solid fa-box-open"></i>
+                <span>Orders</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-users"></i>
+                <span>My Group</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-wallet"></i>
+                <span>Wallet</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-headset"></i>
+                <span>Customer Care</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-regular fa-user"></i>
+                <span>Profile</span>
+            </a>
+
+        </nav>
+
+        <button class="logout">
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            Logout
+        </button>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP NAVIGATION -->
+        <header class="topbar">
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="text"
+                id="searchInput"
+                placeholder="Search all products across the platform">
+
+                <button id="searchButton">Search</button>
+            </div>
+
+            <div class="top-icons">
+
+                <a href="#" class="top-link selected">
+                    <i class="fa-solid fa-box"></i>
+                    <span>Orders</span>
+                </a>
+
+                <a href="#" class="top-link">
+                    <i class="fa-solid fa-wallet"></i>
+                    <span>Wallet</span>
+                </a>
+
+                <a href="#" class="top-link">
+                    <i class="fa-solid fa-bell"></i>
+                    <span>Alert</span>
+                </a>
+
+                <a href="#" class="top-link">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Dashboard</span>
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <!-- PRODUCT LAYOUT -->
+        <section class="product-layout">
+
+            <!-- PRODUCT CARD -->
+            <div class="product-card">
+
+                <div class="product-heading">
+
+                    <h3>Premium Foreign Rice (50kg)</h3>
+
+                    <span class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Verified Seller
+                    </span>
+
+                </div>
+
+                <div class="product-image">
+                    <img src="assets/bag of rice.png"
+                    alt="Mama Gold Premium Rice">
+                </div>
+
+                <div class="price-row">
+
+                    <h2>NGN 4,450.72</h2>
+
+                    <span>12 of 20 Members</span>
+
+                </div>
+
+                <p class="contribution-text">
+                    Your contribution per person
+                </p>
+
+                <div class="progress-heading">
+                    <strong>58% filled</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+
+                <div class="total-price">
+                    <span>Total group price</span>
+                    <strong>NGN 33,000</strong>
+                </div>
+
+                <button class="join-button" id="joinButton">
+                    Join Group
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCT DETAILS -->
+            <div class="product-details">
+
+                <h2>50kg Bag of Mama Gold Rice</h2>
+
+                <p class="subtitle">
+                    100% Foreign Rice; Freshly Milled
+                </p>
+
+                <p class="quality">
+                    Natural · Authentic · Premium
+                </p>
+
+                <div class="reviews">
+
+                    <p>35 Reviews</p>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+
+                </div>
+
+                <p class="description">
+                    Mama Gold rice is a popular long-grain
+                    parboiled rice brand in Nigeria known for
+                    being stone-free and cooking up non-sticky
+                    and fluffy. Low in starch and parboiled,
+                    so the grains stay separate and firm—great
+                    for jollof rice, fried rice, and plain boiled
+                    rice without turning mushy.
+                </p>
+
+                <div class="contributions">
+
+                    <h3>Contributions</h3>
+
+                    <div class="quantity-options">
+
+                        <button class="quantity active" data-weight="5kg">
+                            5kg
+                        </button>
+
+                        <button class="quantity" data-weight="10kg">
+                            10kg
+                        </button>
+
+                        <button class="quantity" data-weight="25kg">
+                            25kg
+                        </button>
+
+                        <button class="quantity" data-weight="50kg">
+                            50kg
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

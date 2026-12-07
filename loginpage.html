@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BulkShare - Sign In</title>
+    <link rel="stylesheet" href="loginpage.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Navigation -->
+        <header class="navbar">
+
+            <div class="logo">
+                <span class="logo-icon">🛒</span>
+                <div>
+                    <h2>Bulk<span>Share</span></h2>
+                    <small>Foodstuff Group-Buying & Sharing Platform</small>
+                </div>
+            </div>
+
+            <nav>
+                <a href="#">How it works</a>
+                <a href="#">Explore Groups</a>
+                <a href="#">For Sellers</a>
+            </nav>
+
+            <button class="get-started">Get Started</button>
+
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Left Welcome Section -->
+            <section class="welcome-section">
+
+                <div class="welcome-text">
+                    <h1>Welcome Back</h1>
+                    <p>
+                        Join a group, contribute your shares,<br>
+                        and enjoy your wholesale food<br>
+                        prices without buying the whole bag.
+                    </p>
+                </div>
+
+                <div class="circle circle-one"></div>
+                <div class="circle circle-two"></div>
+
+            </section>
+
+            <!-- Right Login Section -->
+            <section class="login-section">
+
+                <div class="login-card">
+
+                    <div class="login-heading">
+                        <h1>Sign in</h1>
+                        <p>Welcome back, log in to keep your food fresh.</p>
+                    </div>
+
+                    <form id="loginForm">
+
+                        <!-- Phone Number -->
+                        <div class="input-group phone-group">
+                            <span class="country-code">
+                                🇳🇬 +234
+                            </span>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                placeholder="Enter Phone Number"
+                                required
+                            >
+                        </div>
+
+                        <!-- Password -->
+                        <div class="input-group password-group">
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="Enter Password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                id="togglePassword"
+                                class="eye-button"
+                                aria-label="Show password"
+                            >
+                                <svg viewBox="0 0 24 24" width="16" height="16"
+                                     fill="none" stroke="currentColor"
+                                     stroke-width="2">
+                                    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/>
+                                    <circle cx="12" cy="12" r="3"/>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <!-- Remember Me -->
+                        <div class="form-options">
+
+                            <label>
+                                <input type="checkbox" id="remember">
+                                Remember me
+                            </label>
+
+                            <a href="#" id="forgotPassword">
+                                Forgot Password?
+                            </a>
+
+                        </div>
+
+                        <!-- Login Button -->
+                        <button type="submit" class="login-button">
+                            Log in
+                        </button>
+
+                    </form>
+
+                    <!-- Divider -->
+                    <div class="divider">
+                        <span></span>
+                        <small>Or</small>
+                        <span></span>
+                    </div>
+
+                    <!-- Google Login -->
+                    <button class="social-button" id="googleLogin">
+                        <span class="google-icon">G</span>
+                        Continue with Google
+                    </button>
+
+                    <!-- Apple Login -->
+                    <button class="social-button" id="appleLogin">
+                        <svg width="16" height="16" viewBox="0 0 24 24"
+                             fill="currentColor">
+                            <path d="M16.37 12.45c.02 2.12 1.86 2.82 1.88 2.83-.02.05-.29 1-.96 1.99-.58.85-1.19 1.69-2.14 1.71-.93.02-1.23-.55-2.3-.55-1.08 0-1.41.53-2.29.57-.92.04-1.62-.92-2.2-1.77-1.19-1.73-2.1-4.9-.88-7.03.61-1.06 1.7-1.73 2.88-1.75.9-.02 1.75.61 2.3.61.54 0 1.56-.75 2.63-.64.45.02 1.73.18 2.55 1.43-.07.04-1.52.89-1.5 2.6ZM14.8 5.75c.48-.58.8-1.39.71-2.2-.69.03-1.53.46-2.03 1.04-.44.51-.83 1.33-.73 2.12.77.06 1.57-.39 2.05-.96Z"/>
+                        </svg>
+                        Continue with Apple
+                    </button>
+
+                    <!-- Sign Up -->
+                    <p class="signup-text">
+                        Don't have an account?
+                        <a href="#">Sign up</a>
+                    </p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
