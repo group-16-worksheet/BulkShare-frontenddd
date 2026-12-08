@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BulkShare Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="dashboard1.css" />
+</head>
+<body>
+  <main class="dashboard">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <i data-lucide="shopping-basket"></i>
+        </div>
+        <div class="brand-copy">
+          <div><strong>Bulk<span>Share</span></strong></div>
+          <small>Foodstuff Group-Buying &amp; Sharing Platform</small>
+        </div>
+      </div>
+
+      <nav class="side-nav" aria-label="Primary navigation">
+        <button class="nav-link active" type="button"><i data-lucide="layout-dashboard"></i><span>Dashboard</span></button>
+        <button class="nav-link" type="button"><i data-lucide="message-square"></i><span>Notifications</span></button>
+        <button class="nav-link" type="button"><i data-lucide="package"></i><span>Orders</span></button>
+        <button class="nav-link" type="button"><i data-lucide="users"></i><span>My Group</span></button>
+        <button class="nav-link" type="button"><i data-lucide="wallet"></i><span>Wallet</span></button>
+        <button class="nav-link" type="button"><i data-lucide="headphones"></i><span>Customer Care</span></button>
+        <button class="nav-link" type="button"><i data-lucide="user"></i><span>Profile</span></button>
+      </nav>
+
+      <button class="logout" type="button"><i data-lucide="log-out"></i><span>Logout</span></button>
+    </aside>
+
+    <section class="main-area">
+      <header class="topbar">
+        <label class="search">
+          <i data-lucide="search"></i>
+          <input type="search" placeholder="Search all products across the platform" />
+        </label>
+        <button class="search-button" type="button">Search</button>
+        <div class="top-actions">
+          <button type="button" aria-label="Orders"><i data-lucide="package"></i><span>Orders</span></button>
+          <button type="button" aria-label="Wallet"><i data-lucide="wallet-cards"></i><span>Wallet</span></button>
+          <button type="button" aria-label="Alerts"><i data-lucide="bell"></i><span>Alert</span></button>
+          <button class="dashboard-user" type="button" aria-label="Dashboard"><i data-lucide="user-round"></i><span>Dashboard</span></button>
+        </div>
+      </header>
+
+      <div class="content">
+        <h1>Good morning, Joe!</h1>
+
+        <section class="metrics">
+          <article class="metric-card">
+            <div>
+              <h2>Wallet Balance</h2>
+              <strong>NGN 24,450.72</strong>
+            </div>
+            <i data-lucide="wallet-cards"></i>
+          </article>
+          <article class="metric-card">
+            <div>
+              <h2>Active Preorder</h2>
+              <strong>4</strong>
+            </div>
+            <i data-lucide="package"></i>
+          </article>
+          <article class="metric-card">
+            <div>
+              <h2>Completed Orders</h2>
+              <strong>2</strong>
+            </div>
+            <i data-lucide="circle-check-big"></i>
+          </article>
+          <article class="metric-card">
+            <div>
+              <h2>Avg Order Value</h2>
+              <strong>NGN21,342.21</strong>
+            </div>
+            <i data-lucide="chart-no-axes-column-increasing"></i>
+          </article>
+        </section>
+
+        <div class="tabs" role="tablist">
+          <button class="tab active" type="button" role="tab" aria-selected="true">Overview</button>
+          <button class="tab" type="button" role="tab" aria-selected="false">Activity</button>
+        </div>
+
+        <section class="overview-grid">
+          <article class="preorders-card">
+            <header>
+              <h2>Recent Preorders</h2>
+              <p>Your recent preorder commitments</p>
+            </header>
+            <div class="preorder-list">
+              <button class="preorder-row" type="button">
+                <span class="order-icon"><i data-lucide="shopping-bag"></i></span>
+                <span class="order-info"><strong>Order #001</strong><small><i data-lucide="calendar-days"></i>13/04/2025</small></span>
+                <span class="order-right"><strong>NGN 5,420.00</strong><em class="status in-progress">In Progress</em></span>
+              </button>
+              <button class="preorder-row" type="button">
+                <span class="order-icon"><i data-lucide="shopping-bag"></i></span>
+                <span class="order-info"><strong>Order #002</strong><small><i data-lucide="calendar-days"></i>03/06/2025</small></span>
+                <span class="order-right"><strong>NGN 12,120.00</strong><em class="status completed">Completed</em></span>
+              </button>
+              <button class="preorder-row" type="button">
+                <span class="order-icon"><i data-lucide="shopping-bag"></i></span>
+                <span class="order-info"><strong>Order #003</strong><small><i data-lucide="calendar-days"></i>23/06/2025</small></span>
+                <span class="order-right"><strong>NGN 12,120.00</strong><em class="status completed">Completed</em></span>
+              </button>
+              <button class="preorder-row" type="button">
+                <span class="order-icon"><i data-lucide="shopping-bag"></i></span>
+                <span class="order-info"><strong>Order #021</strong><small><i data-lucide="calendar-days"></i>13/04/2025</small></span>
+                <span class="order-right"><strong>NGN 8,420.00</strong><em class="status in-progress">In Progress</em></span>
+              </button>
+            </div>
+            <button class="view-all" type="button">View All Preorders</button>
+          </article>
+
+          <aside class="spending-card">
+            <div class="donut" aria-label="Total buy NGN 21,342.21">
+              <div class="donut-center"><strong>Total Buy</strong><span>NGN21,342.21</span></div>
+            </div>
+            <div class="legend">
+              <span><i class="green"></i>Order 001</span>
+              <span><i class="dark"></i>Order 002</span>
+              <span><i class="orange"></i>Order 003</span>
+              <span><i class="gold"></i>Order 021</span>
+            </div>
+            <div class="mini-grid">
+              <article><strong>Active Preorder</strong><b>4</b></article>
+              <article><strong>Active Group</strong><b>4</b></article>
+              <article><strong>Avg Order Value</strong><b>NGN21,342.21</b></article>
+              <article><strong>Completed Orders</strong><b>2</b></article>
+            </div>
+          </aside>
+        </section>
+
+        <footer class="benefits">
+          <div><i data-lucide="badge-check"></i><span><strong>Verified Sellers</strong><small>Trusted and screened market seller</small></span></div>
+          <div><i data-lucide="chart-no-axes-combined"></i><span><strong>Live Market prices</strong><small>Stay informed with up-to date prices</small></span></div>
+          <div><i data-lucide="wallet-cards"></i><span><strong>Payment Tracking</strong><small>See your contributions and group progress in real time</small></span></div>
+        </footer>
+      </div>
+    </section>
+  </main>
+  <script src="dashboard1.js"></script>
+</body>
+</html>
