@@ -404,5 +404,19 @@ body {
       color: #777;
       font-size: 12px;
     }
-@media (max-width: 768px) {
-}
+@media screen and (max-width: 380px) {
+.hero-content h1 {
+    font-size: 29px;
+  }
+  .nav-buttons button {
+    font-size: 11px;
+    padding: 8px;
+  }
+
+  .hero-image {
+    height: 190px;
+  }
+  .group-card img {
+    height: 150px;
+  }
+  }
