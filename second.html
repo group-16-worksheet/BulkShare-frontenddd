@@ -26,7 +26,7 @@
   <main class="main">
 
     <header class="topbar">
-      <div class="group-selector">
+      <div class="group-selector" id="groupSelect">
     <span class="group-icon">👥</span>
     <span class="group-name">Ogba Estate Mums</span>
     <span class="group-divider">|</span>
@@ -39,6 +39,10 @@
 
         <button class="btn primary" id="newShareBtn">
           ＋ Create New Share
+        </button>
+
+        <button class="btn" id="placeOrderBtn" hidden>
+          Place Group Order
         </button>
 
         <div class="avatar">AT</div>
@@ -93,20 +97,24 @@
         </div>
 
         <div class="metric">
-          <span>Paid:</span>
+          <span>Amount Due:</span>
           <strong id="paidAmount">NGN 33,000</strong>
         </div>
 
         <div class="metric">
-          <span>Est. Savings:</span>
-          <strong>NGN 7,000</strong>
+          <span>Confirmed Payments:</span>
+          <strong id="amountPaid">NGN 0</strong>
         </div>
+
+        <button class="btn primary" id="recordPaymentBtn">
+          Record Payment
+        </button>
       </div>
 
     </section>
 
     <section class="panel table-panel">
-      <h2>Coordinator Payment Review - 50kg of Rice</h2>
+      <h2>Coordinator Payment & Refund Review</h2>
 
       <div class="table-wrap">
         <table>
@@ -121,42 +129,7 @@
             </tr>
           </thead>
 
-          <tbody>
-            <tr>
-              <td>Adebayo K.</td>
-              <td>2 Portions</td>
-              <td>NGN 33,000</td>
-              <td>
-                <button class="proof" data-proof="Receipt">
-                  View Receipt
-                </button>
-              </td>
-              <td><span class="tag">✓ Confirmed</span></td>
-              <td>
-                <button class="action" disabled>✓ Approved</button>
-              </td>
-            </tr>
-
-            <tr>
-              <td>Ngozi O.</td>
-              <td>1 Portion</td>
-              <td>NGN 16,500</td>
-              <td>
-                <button class="proof" data-proof="Payment proof">
-                  View Proof
-                </button>
-              </td>
-              <td>
-                <span class="tag pending" id="ngoziStatus">
-                  Pending Review
-                </span>
-              </td>
-              <td>
-                <button class="action" id="confirmNgozi">
-                  Confirm
-                </button>
-              </td>
-            </tr>
+          <tbody id="paymentRows">
           </tbody>
         </table>
       </div>
@@ -176,6 +149,7 @@
 
 <div class="toast" id="toast"></div>
 
-<script src="script.js"></script>
+<script src="config.js"></script>
+<script src="second.js"></script>
 </body>
 </html>

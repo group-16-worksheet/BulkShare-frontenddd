@@ -1,63 +1,65 @@
+document.addEventListener("DOMContentLoaded", () => {
+    const loginForm = document.getElementById("loginForm");
+    const emailInput = document.getElementById("email");
+    const passwordInput = document.getElementById("password");
+    const togglePassword = document.getElementById("togglePassword");
+    const loginButton = loginForm?.querySelector(".login-button");
 
-// Show and hide password
-
-const passwordInput = document.getElementById("password");
-const togglePassword = document.getElementById("togglePassword");
-
-togglePassword.addEventListener("click", function () {
-
-    if (passwordInput.type === "password") {
-        passwordInput.type = "text";
-        togglePassword.setAttribute("aria-label", "Hide password");
-    } else {
-        passwordInput.type = "password";
-        togglePassword.setAttribute("aria-label", "Show password");
-    }
-
-});
-
-// Login form
-
-const loginForm = document.getElementById("loginForm");
-
-loginForm.addEventListener("submit", function (event) {
-
-    event.preventDefault();
-
-    const phone = document.getElementById("phone").value.trim();
-    const password = passwordInput.value;
-
-    if (!phone || !password) {
-        alert("Please enter your phone number and password.");
+    if (!loginForm || !emailInput || !passwordInput || !loginButton) {
+        console.error("Login form elements could not be found.");
         return;
     }
 
-    alert("Login form submitted successfully!");
+    if (togglePassword) {
+        togglePassword.addEventListener("click", () => {
+            const passwordIsHidden = passwordInput.type === "password";
+            passwordInput.type = passwordIsHidden ? "text" : "password";
+            togglePassword.setAttribute(
+                "aria-label",
+                passwordIsHidden ? "Hide password" : "Show password"
+            );
+        });
+    }
 
-});
+    loginForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
 
-// Forgot password
+        const email = emailInput.value.trim();
+        const password = passwordInput.value;
 
-document.getElementById("forgotPassword").addEventListener("click", function (event) {
+        if (!email || !password) {
+            alert("Please enter your email and password.");
+            return;
+        }
 
-    event.preventDefault();
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(email)) {
+            alert("Please enter a valid email address.");
+            return;
+        }
 
-    alert("Password recovery will be available soon.");
+        loginButton.disabled = true;
+        loginButton.textContent = "Logging in...";
 
-});
+        try {
+            const data = await window.BulkShareApi.request("/api/auth/login", {
+                method: "POST",
+                auth: false,
+                body: { email, password }
+            });
+            window.BulkShareApi.saveSession(data.token, data.user);
 
-// Google login
-
-document.getElementById("googleLogin").addEventListener("click", function () {
-
-    alert("Google sign-in will be connected soon.");
-
-});
-
-// Apple login
-
-document.getElementById("appleLogin").addEventListener("click", function () {
-
-    alert("Apple sign-in will be connected soon.");
-
+            const destination = window.BulkShareApi.getReturnTo("./dashboard.html");
+            window.location.assign(destination);
+        } catch (error) {
+            console.error("Login error:", error);
+            alert(
+                error.message ||
+                "Unable to connect to BulkShare. Please try again."
+            );
+        } finally {
+            loginButton.disabled = false;
+            loginButton.textContent = "Log in";
+        }
+    });
 });

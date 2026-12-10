@@ -451,3 +451,19 @@ body {
         font-size: 18px;
     }
 }
+/* Email input alignment */
+.input-group {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.input-group input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.input-group input[type="email"] {
+    padding: 15px 18px;
+    margin: 0;
+    text-align: left;
+}

@@ -272,6 +272,15 @@ button {
     border-color: #9DBE9E;
 }
 
+.portion:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+#placeOrderBtn[hidden] {
+  display: none;
+}
+
 .portion .number {
   position: absolute;
   top: 6px;

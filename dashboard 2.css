@@ -308,6 +308,17 @@ button {
     border-radius: 7px;
 }
 
+.order-action {
+    margin-left: auto;
+    padding: 5px 7px;
+    border: 1px solid #d8c9b2;
+    border-radius: 5px;
+    background: #fffaf1;
+    color: var(--dark-green);
+    font-size: 8px;
+    white-space: nowrap;
+}
+
 .order-icon {
     width: 34px;
     height: 34px;

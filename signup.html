@@ -1,119 +1,247 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>BulkShare - Sign up</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito+Sans:wght@700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="signup.css" />
-  </head>
-  <body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BulkShare - Sign Up</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito+Sans:wght@700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+
+<main class="app">
+
+    <!-- HEADER -->
     <header class="topbar">
-      <a class="brand" href="#" aria-label="BulkShare home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 42 42" role="img">
-            <path d="M8 14h26l-3 18H11L8 14Z" fill="#eef8e8" stroke="#12825b" stroke-width="2.2" stroke-linejoin="round"/>
-            <path d="M13 14c.8-6 3.8-9 8-9s7.2 3 8 9" fill="none" stroke="#12825b" stroke-width="2.4" stroke-linecap="round"/>
-            <path d="M15 21v7M21 20v8M27 21v7" stroke="#12825b" stroke-width="2.2"/>
-            <path d="M8 14h26" stroke="#12825b" stroke-width="2.2" stroke-linecap="round"/>
-          </svg>
-        </span>
-        <span class="brand-copy">
-          <strong>BulkShare</strong>
-          <small>Foodstuff Group Buying &amp; Sharing Platform</small>
-        </span>
-      </a>
 
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#">How it works</a>
-        <a href="#">Explore Groups</a>
-        <a href="#">For Sellers</a>
-      </nav>
+        <a href="#" class="brand">
+ <span class="logo-icon">🛒</span>
+            <span class="brand-copy">
+                <strong>Bulk<span style="color:#f58220">Share</span></strong>
+                <small>Foodstuff Group-Buying & Sharing Platform</small>
+            </span>
 
-      <button class="header-cta" type="button">Get Started</button>
+        </a>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="#how-it-works">How it works</a>
+            <a href="#groups">Explore Groups</a>
+            <a href="#sellers">For Sellers</a>
+            <a href="#signup" class="header-cta">Get Started</a>
+        </nav>
+
     </header>
 
-    <main class="signup-layout">
-      <section class="form-column" aria-label="Sign up form">
-        <form class="signup-card" id="signupForm">
-          <h1>Sign up</h1>
-          <p class="form-subtitle">Enjoy your fresh offers.</p>
 
-          <label class="field">
-            <span class="sr-only">Full name</span>
-            <input type="text" name="fullName" placeholder="Full Name" autocomplete="name" />
-          </label>
+    <!-- SIGNUP SECTION -->
+    <section class="signup-layout" id="signup">
 
-          <div class="field phone-field">
-            <button class="country-code" type="button" aria-label="Choose country code">
-              <span class="flag" aria-hidden="true">
-                <i></i><i></i><i></i>
-              </span>
-              <span>+234</span>
-            </button>
-            <span class="phone-divider"></span>
-            <label class="phone-input">
-              <span class="sr-only">Phone number</span>
-              <input type="tel" name="phone" placeholder="Enter Phone Number" autocomplete="tel" />
-            </label>
-          </div>
+        <!-- LEFT FORM COLUMN -->
+        <div class="form-column">
 
-          <label class="field password-field">
-            <span class="sr-only">Password</span>
-            <input id="password" type="password" name="password" placeholder="Enter Password" autocomplete="new-password" />
-            <button class="eye-toggle" type="button" data-target="password" aria-label="Show password">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M2.5 12s3.5-5 9.5-5 9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z" fill="none" stroke="currentColor" stroke-width="1.7"/>
-                <circle cx="12" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
-                <path class="eye-slash" d="M4 20 20 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-              </svg>
-            </button>
-          </label>
+            <div class="signup-card">
 
-          <label class="field password-field">
-            <span class="sr-only">Confirm password</span>
-            <input id="confirmPassword" type="password" name="confirmPassword" placeholder="Confirm Password" autocomplete="new-password" />
-            <button class="eye-toggle" type="button" data-target="confirmPassword" aria-label="Show password">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M2.5 12s3.5-5 9.5-5 9.5 5 9.5 5-3.5 5-9.5 5-9.5-5-9.5-5Z" fill="none" stroke="currentColor" stroke-width="1.7"/>
-                <circle cx="12" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
-                <path class="eye-slash" d="M4 20 20 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-              </svg>
-            </button>
-          </label>
+                <h1>Sign up</h1>
 
-          <label class="terms">
-            <input type="checkbox" name="terms" />
-            <span class="custom-checkbox" aria-hidden="true"></span>
-            <span>I agree to the <a href="#">Terms &amp; Conditions</a></span>
-          </label>
+                <p class="form-subtitle">
+                    Enjoy your fresh offers.
+                </p>
 
-          <button class="submit-button" type="submit">Sign up</button>
-          <p class="login-copy">Already have an account? <a href="loginpage.html">Sign in</a></p>
-        </form>
-      </section>
 
-      <section class="visual-column" aria-label="Fresh groceries">
-        <div class="leaf-pattern" aria-hidden="true"></div>
-        <div class="accent-rays" aria-hidden="true">
-          <span></span><span></span><span></span>
+                <form id="signupForm">
+
+                    <!-- FULL NAME -->
+                    <div class="field">
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Full name"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+                    <!-- EMAIL -->
+                    <div class="field">
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Email"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- PASSWORD -->
+                    <div class="field password-field">
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter Password"
+                            minlength="8"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="eye-toggle"
+                            data-target="password"
+                            aria-label="Show password"
+                        >
+                            <svg viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                                <path class="eye-slash" d="M3 3L21 21"/>
+                            </svg>
+                        </button>
+
+                    </div>
+
+
+                    <!-- CONFIRM PASSWORD -->
+                    <div class="field password-field">
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            placeholder="Confirm Password"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="eye-toggle"
+                            data-target="confirmPassword"
+                            aria-label="Show password"
+                        >
+                            <svg viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                                <path class="eye-slash" d="M3 3L21 21"/>
+                            </svg>
+                        </button>
+
+                    </div>
+
+
+                    <!-- TERMS -->
+                    <label class="terms">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            name="terms"
+                            required
+                        >
+
+                        <span class="custom-checkbox"></span>
+
+                        <span>
+                            I agree to the
+                            <a href="terms.html">Terms & Conditions</a>
+                        </span>
+
+                    </label>
+
+
+                    <!-- MESSAGE -->
+                    <p
+                        class="form-message"
+                        id="formMessage"
+                        aria-live="polite"
+                    ></p>
+
+
+                    <!-- SUBMIT BUTTON -->
+                    <button
+                        type="submit"
+                        class="submit-button"
+                    >
+                        Sign up
+                    </button>
+
+                </form>
+
+
+                <!-- LOGIN -->
+                <p class="login-copy">
+                    Already have an Account?
+                    <a href="loginpage.html">Sign in</a>
+                </p>
+
+            </div>
+
         </div>
-        <div class="product-bowl bowl-one" aria-hidden="true">
-          <img src="assets/bowl-grains.jpg" alt="" />
-        </div>
-        <div class="market-photo" aria-hidden="true">
-          <img src="assets/market.jpg" alt="" />
-        </div>
-        <div class="woven-baskets" aria-hidden="true">
-          <img src="assets/baskets.jpg" alt="" />
-        </div>
-        <div class="product-bowl bowl-two" aria-hidden="true">
-          <img src="assets/bowl-legumes.jpg" alt="" />
-        </div>
-      </section>
-    </main>
-    <script src="signup.js"></script>
-  </body>
+
+
+        <!-- RIGHT IMAGE COLUMN -->
+<div class="visual-column">
+
+    <!-- Decorative background -->
+    <div class="leaf-pattern"></div>
+
+    <!-- Orange decorative rays -->
+    <div class="accent-rays">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Main foodstuff image -->
+    <div class="main-food-image">
+        <img
+            src="assets/groceries.png"
+            alt="BulkShare foodstuff collection"
+        >
+    </div>
+
+    <!-- Rice image -->
+    <div class="floating-image rice-image">
+        <img
+            src="assets/rice.jpg"
+            alt="Fresh Nigerian rice"
+        >
+    </div>
+
+    <!-- King's cooking oil -->
+    <div class="floating-image oil-image">
+        <img
+            src="assets/kings oil.jpg"
+            alt="King's cooking oil"
+        >
+    </div>
+
+    <!-- Nigerian market image -->
+    <div class="floating-image market-image">
+        <img
+            src="assets/marketplace.jpg"
+            alt="Nigerian food market"
+        >
+    </div>
+</div>      
+    </section>
+
+</main>
+<script src="config.js"></script>
+<script src="signup.js"></script>
+</body>
 </html>

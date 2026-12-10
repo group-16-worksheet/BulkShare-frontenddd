@@ -62,21 +62,18 @@
                         <p>Welcome back, log in to keep your food fresh.</p>
                     </div>
 
-                    <form id="loginForm">
-
-                        <!-- Phone Number -->
-                        <div class="input-group phone-group">
-                            <span class="country-code">
-                                🇳🇬 +234
-                            </span>
-
-                            <input
-                                type="tel"
-                                id="phone"
-                                placeholder="Enter Phone Number"
-                                required
-                            >
-                        </div>
+                    <form id="loginForm" novalidate>
+                    <!-- Email -->
+<div class="input-group">
+    <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter Email Address"
+        autocomplete="email"
+        required
+    >
+</div>
 
                         <!-- Password -->
                         <div class="input-group password-group">
@@ -159,7 +156,7 @@
 
     </div>
 
-    <script src="script.js"></script>
-
+    <script src="config.js" defer></script>
+    <script src="loginpage.js" defer></script>
 </body>
 </html>
